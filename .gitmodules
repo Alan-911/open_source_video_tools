@@ -1,0 +1,12 @@
+[submodule "ComfyUI"]
+	path = ComfyUI
+	url = https://github.com/Comfy-Org/ComfyUI.git
+[submodule "CogVideo"]
+	path = CogVideo
+	url = https://github.com/THUDM/CogVideo.git
+[submodule "LTX-2"]
+	path = LTX-2
+	url = https://github.com/Lightricks/LTX-2.git
+[submodule "Wan2.2"]
+	path = Wan2.2
+	url = https://github.com/Wan-Video/Wan2.2.git
